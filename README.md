@@ -15,13 +15,14 @@ Collection of projects curated by **@dharanishvasudhev**.
 | 7 | Link Bookmark Organizer | 2026-10-07 | [`07-link-bookmark-organizer`](./07-link-bookmark-organizer) |
 | 8 | Attendance Percentage Helper | 2026-10-08 | [`08-attendance-percentage-helper`](./08-attendance-percentage-helper) |
 | 9 | CSV Duplicate Cleaner | 2026-10-09 | [`09-csv-duplicate-cleaner`](./09-csv-duplicate-cleaner) |
-| 10 | House Price Predictor | 2026-12-18 | [`01-house-price-predictor`](./01-house-price-predictor) |
-| 11 | Email Spam Classifier | 2026-12-19 | [`02-email-spam-classifier`](./02-email-spam-classifier) |
-| 12 | Iris Flower Classifier | 2026-12-20 | [`03-iris-flower-classifier`](./03-iris-flower-classifier) |
-| 13 | Student Grade Analyzer | 2026-12-21 | [`04-student-grade-analyzer`](./04-student-grade-analyzer) |
-| 14 | Movie Sentiment Checker | 2026-12-22 | [`05-movie-sentiment-checker`](./05-movie-sentiment-checker) |
-| 15 | Customer Churn Risk Scorer | 2026-12-23 | [`06-customer-churn-risk-scorer`](./06-customer-churn-risk-scorer) |
-| 16 | Weather Anomaly Detector | 2026-12-24 | [`07-weather-anomaly-detector`](./07-weather-anomaly-detector) |
-| 17 | Expense Tracker CLI | 2026-12-25 | [`08-expense-tracker-cli`](./08-expense-tracker-cli) |
-| 18 | Sales Moving Average Forecast | 2026-12-26 | [`09-sales-moving-average-forecast`](./09-sales-moving-average-forecast) |
-| 19 | Password Strength Checker | 2026-12-27 | [`10-password-strength-checker`](./10-password-strength-checker) |
+| 10 | Credit Score Estimator | 2026-10-10 | [`10-credit-score-estimator`](./10-credit-score-estimator) |
+| 11 | House Price Predictor | 2026-12-18 | [`01-house-price-predictor`](./01-house-price-predictor) |
+| 12 | Email Spam Classifier | 2026-12-19 | [`02-email-spam-classifier`](./02-email-spam-classifier) |
+| 13 | Iris Flower Classifier | 2026-12-20 | [`03-iris-flower-classifier`](./03-iris-flower-classifier) |
+| 14 | Student Grade Analyzer | 2026-12-21 | [`04-student-grade-analyzer`](./04-student-grade-analyzer) |
+| 15 | Movie Sentiment Checker | 2026-12-22 | [`05-movie-sentiment-checker`](./05-movie-sentiment-checker) |
+| 16 | Customer Churn Risk Scorer | 2026-12-23 | [`06-customer-churn-risk-scorer`](./06-customer-churn-risk-scorer) |
+| 17 | Weather Anomaly Detector | 2026-12-24 | [`07-weather-anomaly-detector`](./07-weather-anomaly-detector) |
+| 18 | Expense Tracker CLI | 2026-12-25 | [`08-expense-tracker-cli`](./08-expense-tracker-cli) |
+| 19 | Sales Moving Average Forecast | 2026-12-26 | [`09-sales-moving-average-forecast`](./09-sales-moving-average-forecast) |
+| 20 | Password Strength Checker | 2026-12-27 | [`10-password-strength-checker`](./10-password-strength-checker) |
