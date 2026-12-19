@@ -7,3 +7,4 @@ Collection of projects curated by **@dharanishvasudhev**.
 | # | Project | Date | Folder |
 | - | ------- | ---- | ------ |
 | 1 | House Price Predictor | 2026-12-18 | [`01-house-price-predictor`](./01-house-price-predictor) |
+| 2 | Email Spam Classifier | 2026-12-19 | [`02-email-spam-classifier`](./02-email-spam-classifier) |
