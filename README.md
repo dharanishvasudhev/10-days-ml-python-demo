@@ -8,3 +8,4 @@ Collection of projects curated by **@dharanishvasudhev**.
 | - | ------- | ---- | ------ |
 | 1 | House Price Predictor | 2026-12-18 | [`01-house-price-predictor`](./01-house-price-predictor) |
 | 2 | Email Spam Classifier | 2026-12-19 | [`02-email-spam-classifier`](./02-email-spam-classifier) |
+| 3 | Iris Flower Classifier | 2026-12-20 | [`03-iris-flower-classifier`](./03-iris-flower-classifier) |
