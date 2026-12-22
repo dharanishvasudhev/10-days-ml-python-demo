@@ -10,3 +10,4 @@ Collection of projects curated by **@dharanishvasudhev**.
 | 2 | Email Spam Classifier | 2026-12-19 | [`02-email-spam-classifier`](./02-email-spam-classifier) |
 | 3 | Iris Flower Classifier | 2026-12-20 | [`03-iris-flower-classifier`](./03-iris-flower-classifier) |
 | 4 | Student Grade Analyzer | 2026-12-21 | [`04-student-grade-analyzer`](./04-student-grade-analyzer) |
+| 5 | Movie Sentiment Checker | 2026-12-22 | [`05-movie-sentiment-checker`](./05-movie-sentiment-checker) |
