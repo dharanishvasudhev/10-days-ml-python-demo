@@ -11,3 +11,4 @@ Collection of projects curated by **@dharanishvasudhev**.
 | 3 | Iris Flower Classifier | 2026-12-20 | [`03-iris-flower-classifier`](./03-iris-flower-classifier) |
 | 4 | Student Grade Analyzer | 2026-12-21 | [`04-student-grade-analyzer`](./04-student-grade-analyzer) |
 | 5 | Movie Sentiment Checker | 2026-12-22 | [`05-movie-sentiment-checker`](./05-movie-sentiment-checker) |
+| 6 | Customer Churn Risk Scorer | 2026-12-23 | [`06-customer-churn-risk-scorer`](./06-customer-churn-risk-scorer) |
