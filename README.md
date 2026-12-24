@@ -12,3 +12,4 @@ Collection of projects curated by **@dharanishvasudhev**.
 | 4 | Student Grade Analyzer | 2026-12-21 | [`04-student-grade-analyzer`](./04-student-grade-analyzer) |
 | 5 | Movie Sentiment Checker | 2026-12-22 | [`05-movie-sentiment-checker`](./05-movie-sentiment-checker) |
 | 6 | Customer Churn Risk Scorer | 2026-12-23 | [`06-customer-churn-risk-scorer`](./06-customer-churn-risk-scorer) |
+| 7 | Weather Anomaly Detector | 2026-12-24 | [`07-weather-anomaly-detector`](./07-weather-anomaly-detector) |
