@@ -13,3 +13,4 @@ Collection of projects curated by **@dharanishvasudhev**.
 | 5 | Movie Sentiment Checker | 2026-12-22 | [`05-movie-sentiment-checker`](./05-movie-sentiment-checker) |
 | 6 | Customer Churn Risk Scorer | 2026-12-23 | [`06-customer-churn-risk-scorer`](./06-customer-churn-risk-scorer) |
 | 7 | Weather Anomaly Detector | 2026-12-24 | [`07-weather-anomaly-detector`](./07-weather-anomaly-detector) |
+| 8 | Expense Tracker CLI | 2026-12-25 | [`08-expense-tracker-cli`](./08-expense-tracker-cli) |
