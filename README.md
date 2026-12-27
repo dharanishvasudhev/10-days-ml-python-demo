@@ -15,3 +15,4 @@ Collection of projects curated by **@dharanishvasudhev**.
 | 7 | Weather Anomaly Detector | 2026-12-24 | [`07-weather-anomaly-detector`](./07-weather-anomaly-detector) |
 | 8 | Expense Tracker CLI | 2026-12-25 | [`08-expense-tracker-cli`](./08-expense-tracker-cli) |
 | 9 | Sales Moving Average Forecast | 2026-12-26 | [`09-sales-moving-average-forecast`](./09-sales-moving-average-forecast) |
+| 10 | Password Strength Checker | 2026-12-27 | [`10-password-strength-checker`](./10-password-strength-checker) |
